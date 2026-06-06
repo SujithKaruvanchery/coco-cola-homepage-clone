@@ -3,6 +3,8 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
+
+
 nav {
     display: flex;
     align-items: center;
@@ -10,6 +12,10 @@ nav {
     padding: 15px;
     padding-top: 20px;
     padding-bottom: 20px;
+}
+
+.menu-select {
+    display: none;
 }
 
 .logo {
@@ -109,7 +115,7 @@ footer {
 
 .footer a {
     color: white;
-    padding-top: 2x;
+    padding-top: 2px;
     font-weight: bold;
 }
 
@@ -432,4 +438,209 @@ footer hr {
     background: #f1f1f1;
     padding-top: 50px;
     padding-bottom: 50px;
+}
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+
+@media screen and (max-width: 992px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .experience-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .experience-para {
+        margin-left: 0;
+    }
+
+    .experience-image img {
+        width: 100%;
+        max-width: 540px;
+        height: auto;
+    }
+
+    .card-section {
+        padding-left: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 90%;
+        margin: 15px auto;
+    }
+
+    .bookofrecord-section {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .bookofrecord-section .one {
+        position: static;
+        width: 100%;
+        padding: 30px;
+        margin-top: 20px;
+    }
+
+    .book-record-image img {
+        width: 100%;
+        height: auto;
+        margin-top: 0;
+    }
+
+    .brand-logos div {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-links {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo {
+        width: 120px;
+    }
+
+    ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .carousel {
+        width: 100%;
+    }
+
+    .slide img {
+        width: 100%;
+        height: auto;
+    }
+
+    .experience-content {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .experience-para {
+        margin-left: 0;
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .experience-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .card-section {
+        padding-left: 0;
+    }
+
+    .card {
+        width: 100%;
+        margin: 15px 0;
+        display: block;
+    }
+
+    .card img {
+        width: 100%;
+        height: auto;
+    }
+
+    .bookofrecord-section {
+        display: flex;
+        flex-direction: column;
+        padding: 15px;
+    }
+
+    .bookofrecord-section .one {
+        position: static;
+        width: auto;
+        padding: 20px;
+        margin-top: 20px;
+    }
+
+    .book-record-image img {
+        width: 100%;
+        height: auto;
+    }
+
+    .text-card {
+        width: 100%;
+        height: auto;
+    }
+
+    .brand-logos div {
+        grid-template-columns: 1fr;
+    }
+
+    .brand-logos img {
+        width: 100%;
+        max-width: 250px;
+        height: auto;
+    }
+
+    .button {
+        padding: 10px 40px;
+        font-size: 16px;
+    }
+
+    .explore {
+        padding: 10px 40px;
+        font-size: 16px;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .footer-links {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .footer-links div {
+        width: 100%;
+    }
+
+    .footer-bottom {
+        text-align: center;
+    }
+
+    .product-details {
+        font-size: 14px;
+    }
 }
