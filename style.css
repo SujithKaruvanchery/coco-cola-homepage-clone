@@ -1,17 +1,19 @@
 body {
-    margin: 0;
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: "Outfit", sans-serif;
 }
 
 
+header {
+    padding-top: 10px;
+}
 
 nav {
     display: flex;
     align-items: center;
     gap: 40px;
-    padding: 15px;
+    padding: 12px;
     padding-top: 20px;
-    padding-bottom: 20px;
+    padding-bottom: 35px;
 }
 
 .menu-select {
@@ -19,7 +21,7 @@ nav {
 }
 
 .logo {
-    width: 150px;
+    width: 125px;
 }
 
 ul {
@@ -216,6 +218,10 @@ footer hr {
     margin: 4px 2px;
 }
 
+.button-div {
+    align-items: center;
+}
+
 .experiences h1 {
     text-align: center;
 }
@@ -278,6 +284,7 @@ footer hr {
     height: 460px;
     margin-top: 20px;
     border-radius: 20px;
+    right: 52px;
 
 }
 
@@ -292,8 +299,7 @@ footer hr {
 
 .experiences-section {
     background: #f1f1f1;
-    padding-top: 2px;
-    padding-top: 2px;
+    padding-top: 30px;
 }
 
 .card-content {
@@ -349,7 +355,14 @@ footer hr {
 }
 
 .card-section {
-    padding-left: 63px;
+    padding-left: 63px
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    justify-items: center;
 }
 
 .text-card {
@@ -366,8 +379,8 @@ footer hr {
 }
 
 .book-record-image img {
-    width: 645px;
-    height: auto;
+    width: 650px;
+    height: 550px;
     margin-top: 70px;
     border-radius: 20px;
 }
@@ -375,7 +388,7 @@ footer hr {
 .bookofrecord-section {
     display: flex;
     position: relative;
-    padding: 50px;
+    padding-left: 75px;
     background: #f1f1f1;
 
 }
@@ -384,14 +397,14 @@ footer hr {
     background: #fff;
     padding: 80px;
     border-radius: 20px;
-    height: fit-content;
+    height: 550px;
     position: absolute;
-    width: 35%;
-    right: 50px;
+    width: 550px;
+    right: 52px;
 }
 
 .bookofrecord-section .one button {
-    margin-top: 100px
+    margin-top: 100px;
 }
 
 .text-card {
@@ -510,6 +523,7 @@ body {
 
     .brand-logos div {
         grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
     }
 
     .footer-links {
@@ -600,17 +614,19 @@ body {
     }
 
     .brand-logos div {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        width: 100%;
     }
 
     .brand-logos img {
         width: 100%;
-        max-width: 250px;
+        max-width: 140px;
         height: auto;
     }
 
     .button {
-        padding: 10px 40px;
+        padding: 10px 115px;
         font-size: 16px;
     }
 
@@ -643,4 +659,56 @@ body {
     .product-details {
         font-size: 14px;
     }
+}
+
+#navbarSupportedContent a {
+    text-decoration: none !important;
+    color: black !important;
+    padding-left: px;
+}
+
+@media (max-width: 768px) {
+    .carousel-div {
+        width: 100%;
+        margin: 0;
+        padding: 10px;
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    .carousel-div img {
+        width: 300px;
+        height: 680px;
+    }
+}
+
+@media (max-width: 768px) {
+    .experience-content {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .experience-image {
+        order: 1;
+    }
+
+    .experience-para {
+        order: 2;
+        text-align: center;
+        margin-top: 20px;
+        font-size: 20px;
+    }
+
+    .explore {
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        padding: 10px 115px;
+        font-size: 16px;
+        margin: 4px 2px;
+    }
+}
+
+#navbarSupportedContent ul {
+    align-items: start;
 }
