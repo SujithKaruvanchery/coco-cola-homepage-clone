@@ -111,7 +111,7 @@ footer {
     padding: 20px;
     margin-right: 0;
     margin-left: 0;
-    padding-top: 20px;
+    padding-top: 100px;
     padding-bottom: 100px;
 }
 
@@ -132,6 +132,10 @@ footer {
     display: flex;
     justify-content: space-between;
     margin-top: 20px;
+}
+
+.footer-links h6{
+    font-size: 13px;
 }
 
 .footer-links div {
@@ -741,3 +745,139 @@ body {
         height: auto;
     }
 }
+
+@media (max-width: 768px) {
+    .book-record-image img {
+        display: block;
+        width: 100%;
+        margin: 0px;
+        padding: 0%;
+        border-radius: 0%;
+    }
+
+    .explore {
+        text-align: center;
+        text-decoration: none;
+        display: inline-block;
+        font-size: 12px;
+        margin: 4px 2px;
+    }
+
+    /* .bookofrecord-section .one {
+    background: #fff;
+    background: black;
+    border-radius: 20px;
+    position: absolute;
+    right: 8px;
+    left: 8px;
+} */
+
+    .bookofrecord-section .one {
+        padding: 0;
+        margin-top: 0;
+        background: black;
+        text-align: center;
+    }
+
+
+    .one p {
+        padding-bottom: 0px;
+    }
+
+    .bookofrecord-section .one button {
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .footer-top {
+        align-items: first baseline;
+    }
+
+    .language {
+        border-style: solid;
+        border-radius: 50px;
+        padding: 1px 55px;
+        font-size: 20px;
+        text-align: center;
+        width: 300px;
+    }
+
+    .footer-logo {
+        padding-bottom: 20px;
+    }
+
+    hr {
+        margin: 20px 0;
+        border: none;
+        border-top: 1px solid white;
+    }
+
+    .about-us {
+        text-align: start;
+    }
+
+    .about-us h6 {
+        font-size: 22px;
+        font-weight: bold;
+        text-transform: capitalize;
+    }
+
+    .need-help {
+        text-align: start;
+    }
+
+    .need-help h6 {
+        font-size: 22px;
+        font-weight: bold;
+        text-transform: capitalize;
+    }
+
+
+    .legal>div {
+        display: grid !important;
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 15px;
+        text-align: start;
+        text-decoration: none !important;
+    }
+
+    .legal a {
+        text-decoration: none !important;
+    }
+
+    #social-media {
+        display: block;
+        gap: 15px;
+        align-items: start;
+        padding-right: 136px;
+        font-size: 15px;
+    }
+
+    .footer-bottom {
+        text-align: start;
+    }
+
+}
+
+.legal a {
+    text-decoration: none !important;
+}
+
+.about-us a {
+    text-decoration: none !important;
+}
+
+.need-help a {
+    text-decoration: none !important;
+}
+
+#social-media {
+    display: block;
+    text-align: right;
+    font-size: 30px;
+}
+/* .about-us-mobile h6,
+.need-help-mobile h6 {
+    display: none;
+} */
