@@ -134,7 +134,7 @@ footer {
     margin-top: 20px;
 }
 
-.footer-links h6{
+.footer-links h6 {
     font-size: 13px;
 }
 
@@ -858,6 +858,34 @@ body {
         text-align: start;
     }
 
+    .about-us-mobile {
+        text-align: start;
+    }
+
+    .need-help-mobile {
+        text-align: start;
+    }
+
+    .about-us-mobile h6 {
+        text-align: start;
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    .need-help-mobile h6 {
+        text-align: start;
+        font-size: 24px;
+        font-weight: bold;
+    }
+
+    #aboutCollapse a {
+        text-decoration: none !important;
+    }
+
+    #helpCollapse a {
+        text-decoration: none !important;
+    }
+
 }
 
 .legal a {
@@ -877,7 +905,3 @@ body {
     text-align: right;
     font-size: 30px;
 }
-/* .about-us-mobile h6,
-.need-help-mobile h6 {
-    display: none;
-} */
